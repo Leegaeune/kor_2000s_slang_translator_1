@@ -1,0 +1,1 @@
+# kor_2000s_slang_translator_1
